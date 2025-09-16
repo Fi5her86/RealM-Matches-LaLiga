@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول مباريات ريال مدريد - الدوري الإسباني 2025/2026</title>
+    <meta name="description" content="جدول كامل لمباريات ريال مدريد في الدوري الإسباني لموسم 2025/2026 بالتوقيت السعودي">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="80" height="80" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" fill="white" stroke="#FEBE10" stroke-width="2"/>
+                        <text x="50" y="65" text-anchor="middle" font-size="40" font-weight="bold" fill="#FEBE10">RM</text>
+                    </svg>
+                </div>
+                <div class="header-text">
+                    <h1>جدول مباريات ريال مدريد</h1>
+                    <p>الدوري الإسباني 2025/2026</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Season Info -->
+    <section class="season-info">
+        <div class="container">
+            <div class="info-cards">
+                <div class="info-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>المدرب</h3>
+                    <p>تشابي ألونسو</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>بداية الموسم</h3>
+                    <p>19 أغسطس 2025</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-flag-checkered"></i>
+                    <h3>نهاية الموسم</h3>
+                    <p>31 مايو 2026</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-futbol"></i>
+                    <h3>عدد المباريات</h3>
+                    <p>38 مباراة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Matches -->
+    <section class="important-matches">
+        <div class="container">
+            <h2><i class="fas fa-star"></i> المباريات الكبرى</h2>
+            <div class="special-matches">
+                <div class="match-card clasico">
+                    <div class="match-badge">الكلاسيكو</div>
+                    <div class="match-info">
+                        <h3>ريال مدريد vs برشلونة</h3>
+                        <p><i class="fas fa-home"></i> البرنابيو - 25-26 أكتوبر 2025</p>
+                        <p><i class="fas fa-plane"></i> كامب نو - 9-10 مايو 2026</p>
+                    </div>
+                </div>
+                <div class="match-card derby">
+                    <div class="match-badge">ديربي مدريد</div>
+                    <div class="match-info">
+                        <h3>ريال مدريد vs أتلتيكو مدريد</h3>
+                        <p><i class="fas fa-plane"></i> الميتروبوليتانو - 27-28 سبتمبر 2025</p>
+                        <p><i class="fas fa-home"></i> البرنابيو - 21-22 مارس 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-calendar"></i> كل المباريات
+                </button>
+                <button class="filter-btn" data-filter="upcoming">
+                    <i class="fas fa-clock"></i> المباريات القادمة
+                </button>
+                <button class="filter-btn" data-filter="home">
+                    <i class="fas fa-home"></i> مباريات البرنابيو
+                </button>
+                <button class="filter-btn" data-filter="away">
+                    <i class="fas fa-plane"></i> مباريات خارج الملعب
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Match Highlight -->
+    <section class="next-match-section" id="nextMatch" style="display: none;">
+        <div class="container">
+            <div class="next-match-card">
+                <h2><i class="fas fa-fire"></i> المباراة القادمة</h2>
+                <div class="next-match-content">
+                    <!-- Will be filled by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Matches Schedule -->
+    <section class="matches-schedule">
+        <div class="container">
+            <h2><i class="fas fa-list"></i> جدول المباريات الكامل</h2>
+            <div class="matches-container" id="matchesContainer">
+                <!-- Matches will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>جميع الأوقات بالتوقيت السعودي (GMT+3)</p>
+            <p>© 2025 - جدول مباريات ريال مدريد - غير رسمي</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/matches-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
